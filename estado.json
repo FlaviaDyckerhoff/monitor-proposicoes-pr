@@ -3675,7 +3675,7 @@
     132627,
     132643
   ],
-  "ultima_execucao": "2026-12-09T08:34:53.467Z",
+  "ultima_execucao": "2026-12-09T20:00:46.660Z",
   "ultima_falha": {
     "data": "2026-08-12T08:37:02.534Z",
     "fonte": "api-public-alep",
@@ -5454,7 +5454,7 @@
     "REQ-2902-2026",
     "REQ-2903-2026"
   ],
-  "ultima_sucesso_api": "2026-12-09T08:34:53.467Z",
+  "ultima_sucesso_api": "2026-12-09T20:00:46.660Z",
   "ultimo_fallback": {
     "data": "2026-08-12T08:37:10.106Z",
     "fonte": "fallback-noticias-alep",
